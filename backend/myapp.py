@@ -139,8 +139,27 @@ CERTIFICATIONS:
 - LetsUpgrade Student Ambassador (Silver)
 - Basics of Cloud Computing and Linux Commands, Aditya College of Engineering (2024)
 
+WORKSHOPS AND TRAINING (delivered with Lare Consulting and Technologies and LARE Cloud Solutions):
+- 20-day MSME RAMP Industrial Skill Development Training Programme (Python full-stack development with AI),
+  Aditya College of Engineering, Madanapalle, July 2026. Ended with "Skill to Solution - Project Expo 2026",
+  where student teams launched their projects.
+- One-week workshop on AI-Powered Application Development (generative AI, prompt engineering, AI agents,
+  full-stack, deployment), Aditya College of Engineering, Madanapalle, 30 November - 5 December 2026.
+- 12-day workshop in Python and competitive programming, for placement readiness,
+  Ramaiah University of Applied Sciences, Bengaluru, February 2026.
+- Expert talk "Accelerators / Incubation Opportunities" (from idea to startup), Aditya College of Engineering,
+  with the Institution's Innovation Council, 25 July 2026.
+- Campus recruitment drive run on LARE Drive, Aditya College of Engineering, 31 July 2026.
+- Upcoming: one-week workshop on AI-Powered Application Development, Mother Theresa Institute of Engineering
+  and Technology, Palamaner, 14-19 December 2026.
+
 PROFESSIONAL EXPERIENCE:
-- IT Executive (Software & Automation) at Agile CAS (October 2025 - Present)
+- Software Engineering, AI Strategy & Technology at Lare Consulting and Technologies and its subsidiary
+  LARE Cloud Solutions (present). Company website: https://lareitcloudsolutions.com
+  Never attach a job title such as Director to this work; describe it as
+  "Software Engineering, AI Strategy & Technology at Lare Consulting and Technologies".
+
+- Software and automation at Agile CAS (October 2025 - Present)
   Works on software development, AI-driven automation, HRMS workflow development, client requirement analysis, and solution delivery for business operations.
   Key impact areas include automating e-publication workflows, reducing manual effort, improving turnaround time, and building scalable internal software systems.
 
